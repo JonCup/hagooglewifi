@@ -3,7 +3,7 @@ import logging
 import secrets
 
 import voluptuous as vol
-from googlewifi import GoogleWifi, GoogleWifiAuthError, GoogleWifiException
+from .api import GoogleWifi, GoogleWifiAuthError, GoogleWifiException
 from homeassistant import config_entries
 from homeassistant.const import (
     CONF_SCAN_INTERVAL,

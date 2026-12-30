@@ -12,9 +12,10 @@
     "iot_class": "cloud_polling",
     "issue_tracker": "https://github.com/JonCup/hagooglewifi/issues",
     "requirements": [
-        "googlewifi==0.1.3"
+        "ghome-foyer-api>=1.0.0,<4.0.0",
+        "gpsoauth>=3.0.1"
     ],
     "ssdp": [],
-    "version": "0.1.41",
+    "version": "0.1.42",
     "zeroconf": []
 }

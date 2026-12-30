@@ -5,7 +5,7 @@ import time
 from datetime import timedelta
 
 import voluptuous as vol
-from googlewifi import (
+from .api import (
     GoogleHomeIgnoreDevice,
     GoogleWifi,
     GoogleWifiAuthError,
